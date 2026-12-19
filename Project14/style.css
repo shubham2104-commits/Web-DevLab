@@ -1,0 +1,65 @@
+/* mobile first - these styles are for phones */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+header {
+  background: darkblue;
+  padding: 15px;
+}
+
+header h1 {
+  color: white;
+  margin: 0 0 10px 0;
+}
+
+header a {
+  color: white;
+  margin-right: 15px;
+}
+
+main {
+  padding: 15px;
+}
+
+.box {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+/* images should shrink on small screens */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+footer {
+  background: #eee;
+  text-align: center;
+  padding: 10px;
+}
+
+/* tablet */
+@media (min-width: 600px) {
+  main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .box {
+    width: 45%;
+  }
+  h2 {
+    width: 100%;
+  }
+}
+
+/* laptop */
+@media (min-width: 1000px) {
+  .box {
+    width: 30%;
+  }
+}
